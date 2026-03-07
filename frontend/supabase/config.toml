@@ -1,0 +1,13 @@
+project_id = "iajjjpeqxefiblnbgsrq"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.upgrade]
+verify_jwt = false
+
+[functions.analyze-document]
+verify_jwt = false
+
+[functions.generate-image]
+verify_jwt = false
